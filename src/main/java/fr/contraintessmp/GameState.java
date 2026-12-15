@@ -391,7 +391,7 @@ public final class GameState {
             if (rules.isEmpty()) continue;
             if (has(rules, Rule.Enforcement.NO_SPRINT) && player.isSprinting()) player.setSprinting(false);
             if (has(rules, Rule.Enforcement.NO_JUMP) && player.getVelocity().y > 0.0 && !player.isTouchingWater()
-                && !player.isClimbing() && !player.isFallFlying() && !player.hasVehicle()
+                && !player.isClimbing() && !player.isGliding() && !player.hasVehicle()
                 && !player.hasStatusEffect(StatusEffects.LEVITATION)) {
                 player.setVelocity(player.getVelocity().x, 0.0, player.getVelocity().z);
             }
